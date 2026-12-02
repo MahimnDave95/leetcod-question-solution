@@ -11,5 +11,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0136-single-number](https://github.com/MahimnDave95/leetcod-question-solution/tree/master/0136-single-number) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/MahimnDave95/leetcod-question-solution/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/MahimnDave95/leetcod-question-solution/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
